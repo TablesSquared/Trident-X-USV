@@ -1,0 +1,128 @@
+Scenario 1
+
+BOUNDARY ID, 13
+----------------
+ Area, 102.6, cm^2
+ Avg. Pressure, -1574.08, dyne/cm2
+ sum FX, 161500, dyne
+ sum FY, -29.1715, dyne
+ sum FZ, -4012.76, dyne
+ Center of Force about X-Axis (Y-Z), -5.70763, -9.42654, cm
+ Center of Force about Y-Axis (X-Z), 3.75004, -10.465, cm
+ Center of Force about Z-Axis (X-Y), 3.75004, -5.69101, cm
+ sum MX, 22531.4, dyne-cm
+ sum MY, -1.50734e+06, dyne-cm
+ sum MZ, 921674, dyne-cm
+
+BOUNDARY ID, 11
+----------------
+ Area, 88.2679, cm^2
+ Avg. Pressure, 1273.28, dyne/cm2
+ sum FX, 5248.63, dyne
+ sum FY, -189.901, dyne
+ sum FZ, -168911, dyne
+ Center of Force about X-Axis (Y-Z), -8.55956, -73.8516, cm
+ Center of Force about Y-Axis (X-Z), 1.18308, -0.664649, cm
+ Center of Force about Z-Axis (X-Y), 0.838271, -5.61044, cm
+ sum MX, 947538, dyne-cm
+ sum MY, -246026, dyne-cm
+ sum MZ, 44701.3, dyne-cm
+
+BOUNDARY ID, 9
+----------------
+ Area, 102.6, cm^2
+ Avg. Pressure, -1605.64, dyne/cm2
+ sum FX, -164738, dyne
+ sum FY, 22.9307, dyne
+ sum FZ, -3972.25, dyne
+ Center of Force about X-Axis (Y-Z), -5.66696, -9.4079, cm
+ Center of Force about Y-Axis (X-Z), -3.75005, -10.4055, cm
+ Center of Force about Z-Axis (X-Y), -3.75004, -5.75467, cm
+ sum MX, 23097.6, dyne-cm
+ sum MY, 1.53495e+06, dyne-cm
+ sum MZ, -933651, dyne-cm
+
+BOUNDARY ID, 8
+----------------
+ Area, 88.2368, cm^2
+ Avg. Pressure, 1371.14, dyne/cm2
+ sum FX, 4157.7, dyne
+ sum FY, -53.5621, dyne
+ sum FZ, -170654, dyne
+ Center of Force about X-Axis (Y-Z), -5.81522, 85.6474, cm
+ Center of Force about Y-Axis (X-Z), 0.947542, 1.26039, cm
+ Center of Force about Z-Axis (X-Y), -0.887297, -5.71047, cm
+ sum MX, 974582, dyne-cm
+ sum MY, 204676, dyne-cm
+ sum MZ, 24127.2, dyne-cm
+
+BOUNDARY ID, 5
+----------------
+ Area, 34.2001, cm^2
+ Avg. Pressure, -1234.31, dyne/cm2
+ sum FX, -42213.4, dyne
+ sum FY, 7.52361, dyne
+ sum FZ, -1351.81, dyne
+ Center of Force about X-Axis (Y-Z), -5.70271, -16.6174, cm
+ Center of Force about Y-Axis (X-Z), -3.75095, -16.4655, cm
+ Center of Force about Z-Axis (X-Y), -3.75095, -5.72242, cm
+ sum MX, 7859.53, dyne-cm
+ sum MY, 696406, dyne-cm
+ sum MZ, -240759, dyne-cm
+
+BOUNDARY ID, 3
+----------------
+ Area, 145.139, cm^2
+ Avg. Pressure, -1276.37, dyne/cm2
+ sum FX, -181937, dyne
+ sum FY, 4.96985, dyne
+ sum FZ, -41515.2, dyne
+ Center of Force about X-Axis (Y-Z), -5.72546, -22.092, cm
+ Center of Force about Y-Axis (X-Z), -4.35938, -16.6806, cm
+ Center of Force about Z-Axis (X-Y), -2.91265, -5.72199, cm
+ sum MX, 237633, dyne-cm
+ sum MY, 3.89843e+06, dyne-cm
+ sum MZ, -1.0417e+06, dyne-cm
+
+BOUNDARY ID, 2
+----------------
+ Area, 34.2001, cm^2
+ Avg. Pressure, -1231.7, dyne/cm2
+ sum FX, 42124.1, dyne
+ sum FY, -8.82517, dyne
+ sum FZ, -1363.43, dyne
+ Center of Force about X-Axis (Y-Z), -5.69982, -16.6191, cm
+ Center of Force about Y-Axis (X-Z), 3.75095, -16.5206, cm
+ Center of Force about Z-Axis (X-Y), 3.75095, -5.66195, cm
+ sum MX, 7573.89, dyne-cm
+ sum MY, -694951, dyne-cm
+ sum MZ, 240067, dyne-cm
+
+BOUNDARY ID, 1
+----------------
+ Area, 145.138, cm^2
+ Avg. Pressure, -1277.88, dyne/cm2
+ sum FX, 182116, dyne
+ sum FY, -30.9324, dyne
+ sum FZ, -41657.2, dyne
+ Center of Force about X-Axis (Y-Z), -5.68307, -22.0959, cm
+ Center of Force about Y-Axis (X-Z), 2.58714, -23.5742, cm
+ Center of Force about Z-Axis (X-Y), 2.90147, -5.67433, cm
+ sum MX, 235647, dyne-cm
+ sum MY, -3.90314e+06, dyne-cm
+ sum MZ, 1.0349e+06, dyne-cm
+
+
+Summary
+-------------------
+Total area, 740.382, cm^2
+TOTAL FX, 6257.08, dyne
+TOTAL FY, -276.968, dyne
+TOTAL FZ, -433437, dyne
+Center of Force about X-Axis (Y-Z), -7.98963, -1.16805, cm
+Center of Force about Y-Axis (X-Z), 2.28843, -2.86533, cm
+Center of Force about Z-Axis (X-Y), -0.0223437, -5.66923, cm
+TOTAL MX, 2.45646e+06, dyne-cm
+TOTAL MY, -16993.2, dyne-cm
+TOTAL MZ, 49357.9, dyne-cm
+Torque, 49357.9, dyne-cm

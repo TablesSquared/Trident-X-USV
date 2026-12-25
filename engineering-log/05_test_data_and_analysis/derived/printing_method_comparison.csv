@@ -1,0 +1,5 @@
+approach,part,filament_g,support_g,support_pct,time_s,outcome
+"Normal slicer, normal supports",Turbine V4.152,87.44,15.2,17.4,13339,Printable baseline
+"Unlayered slicer, no supports",Turbine V4.152,74.29,0.0,0.0,14941,Unreliable: not adopted
+"Normal slicer, normal supports",Turbine V5.3.2_B half,84.2,4.0,4.8,11839,Printable
+"Normal slicer, custom premade support",Turbine V5.3.2_B half,84.6,1.0,1.2,11138,Adopted

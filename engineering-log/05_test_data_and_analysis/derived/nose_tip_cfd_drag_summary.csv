@@ -1,0 +1,13 @@
+source_file,tip_profile,batch,drag_dyne,drag_N,tip_surface_drag_N,tip_share_pct,residual_fx_N
+Cone-HaackResults.csv,Cone,batch2,382209,3.822,2.779,72.7,-0.0014
+EllipitalHaackResults.csv,Elliptical,batch1_invalid,551,0.006,0.013,234.4,0.0002
+EllipitalHaackResults2.csv,Elliptical,batch2,433438,4.334,3.396,78.3,0.0626
+LDHaack-Haack-SUPERTEST.csv,LD-Haack (Von Karman),supertest,229330,2.293,1.663,72.5,-0.0503
+LDHaack-HaackResults.csv,LD-Haack (Von Karman),batch1_invalid,510,0.005,0.012,232.4,-0.0002
+LDHaack-HaackResults2.csv,LD-Haack (Von Karman),batch2,284292,2.843,1.963,69.1,0.0016
+LVHaack-HaackResults-SUPERTEST.csv,LV-Haack,supertest,231501,2.315,1.67,72.1,0.0332
+LVHaack-HaackResults.csv,LV-Haack,batch2,288519,2.885,1.901,65.9,0.0167
+Parabolic-HaackResults.csv,Parabolic,batch2,332761,3.328,2.317,69.6,0.0458
+Tangent-HaackResults-SUPERTEST.csv,Tangent-Haack,supertest,230223,2.302,1.661,72.2,0.0335
+Tangent-HaackResults.csv,Tangent-Haack,batch2,289497,2.895,1.923,66.4,-0.0012
+TangentOgive-HaackResults.csv,Tangent ogive,batch2,434768,4.348,3.302,76.0,-0.0476

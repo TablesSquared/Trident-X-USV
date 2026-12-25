@@ -1,0 +1,95 @@
+{
+  "T1_calibration": {
+    "duration_s": 15.0,
+    "offset_found": [
+      12.04,
+      -7.3
+    ],
+    "offset_true": [
+      12.0,
+      -7.0
+    ],
+    "scale_found": [
+      0.844,
+      1.227
+    ],
+    "heading_error_max_deg": 2,
+    "heading_error_mean_deg": 0.43
+  },
+  "T2_wrap": {
+    "cases": [
+      [
+        10,
+        350,
+        20,
+        20
+      ],
+      [
+        350,
+        10,
+        -20,
+        -20
+      ],
+      [
+        0,
+        180,
+        -180,
+        -180
+      ],
+      [
+        90,
+        90,
+        0,
+        0
+      ],
+      [
+        270,
+        0,
+        -90,
+        -90
+      ]
+    ],
+    "all_pass": true
+  },
+  "T3_scan": {
+    "noise_1dB": {
+      "within_20deg": "17/20",
+      "worst_error_deg": 29,
+      "mean_duration_s": 6.3
+    },
+    "noise_3dB": {
+      "within_20deg": "13/20",
+      "worst_error_deg": 62,
+      "mean_duration_s": 6.3
+    },
+    "noise_6dB": {
+      "within_20deg": "10/20",
+      "worst_error_deg": 62,
+      "mean_duration_s": 6.3
+    }
+  },
+  "T4_turn": {
+    "gyro_sign_+": {
+      "settled": "0/10",
+      "mean_time_s": null,
+      "max_final_error_deg": null
+    },
+    "gyro_sign_-": {
+      "settled": "10/10",
+      "mean_time_s": 7.2,
+      "max_final_error_deg": 7.4
+    }
+  },
+  "T5_autonomous_uncalibrated": "TypeError: 'NoneType' object is not subscriptable",
+  "T6_driver_deadzone": {
+    "stick_y": 0.03,
+    "duty_M1": 0.03,
+    "duty_M8": -0.03
+  },
+  "T7_time_budget_s": {
+    "calibration_if_run_in_auto": 15.0,
+    "scan_incl_pause": 7.3,
+    "turn": 7.2,
+    "remaining_of_20s_without_calibration": 5.5
+  }
+}

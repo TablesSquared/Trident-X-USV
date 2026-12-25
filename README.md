@@ -14,6 +14,10 @@ A twin-hull robot boat built by team GYARADOS (Nanyang Polytechnic) for **Triden
 | Sensing | IMU compass and gyro, radio beacon signal strength |
 | Code | Python on the MARLIN Brain |
 
+## My role
+
+**Main designer.** I came up with the CAD design and ran the simulations.
+
 ## Key results
 
 - **Nose shape:** seven profiles were compared in CFD. LD-Haack had 15–35 % less pressure drag than the parabolic, cone, elliptical and ogive noses. The three Haack variants were too close to separate.
@@ -69,6 +73,7 @@ Colours are set in [`cad/tools/palette.json`](cad/tools/palette.json). The scrip
 |---|---|
 | [`code/main.py`](code/main.py) | Latest robot program found (12 Nov 2026), unmodified. See the [known issues](docs/FINDINGS.md#5-software) before running it. |
 | [`code/prototype/main.py`](code/prototype/main.py) | Earlier proof of concept: calibrate, scan for the beacon, turn towards it |
+| [`code/variants/spatula_test.py`](code/variants/spatula_test.py) | Test program (10 Nov 2026) with separate control of each thruster and the fork servos |
 | [`code/simulation/`](code/simulation/) | Simulated MARLIN SDK and offline tests for both programs |
 
 ```
@@ -85,7 +90,12 @@ code/       robot program, prototype, simulator
 analysis/   CFD exports, derived data, chart script, charts
 docs/       findings
 media/      mechanism animations
+engineering-log/  full working record: design documents, scripts, CFD data, renders, clips, print files
+CAD files/base/   original starter-kit CAD
+*.md        early notes on nose shapes and hull design
 ```
+
+The [engineering log](engineering-log/README.md) holds everything behind the summary, including the scripts that produced the data, plots, animations and slicing comparison.
 
 ## Credits
 
