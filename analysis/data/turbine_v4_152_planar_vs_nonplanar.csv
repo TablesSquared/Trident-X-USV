@@ -1,0 +1,3 @@
+method,layers,time_s,filament_g,support_g,cost,rotary_axis_moves
+"planar (Bambu Studio, tree supports 50 deg)",184,13342,87.34,15.2,2.18,0
+"non-planar (Unlayered, as configured)",404,14941,74.19,0.0,1.85,3

@@ -1,0 +1,16 @@
+{
+  "hide": ["MARLIN Beacon*"],
+  "rules": [
+    { "id": "hull",          "label": "Demihulls",                  "rgb": [84, 92, 102],   "match": ["CompleteHull*"] },
+    { "id": "pods",          "label": "Thruster pods",              "rgb": [186, 195, 206], "match": ["Turbine*"] },
+    { "id": "beams",         "label": "Kit beams",                  "rgb": [160, 166, 174], "match": ["1x beam*", "2x beam*"] },
+    { "id": "fishing_mount", "label": "Fishing servo mounts",       "rgb": [246, 206, 30],  "match": ["Fishing Servo Mount*"] },
+    { "id": "fishing_gear",  "label": "48T fishing drive gears",    "rgb": [232, 112, 28],  "match": ["Spur Gear1:*"] },
+    { "id": "spool_pinion",  "label": "16T spool pinions",          "rgb": [196, 116, 86],  "match": ["Spur Gear2:1", "Spur Gear2:2"] },
+    { "id": "spool",         "label": "Spools",                     "rgb": [240, 238, 230], "match": ["Spool*"] },
+    { "id": "lift_gear",     "label": "Forklift gears",             "rgb": [28, 96, 214],   "match": ["Spur Gear2:3", "BigGear*"] },
+    { "id": "rack",          "label": "Forklift racks",             "rgb": [138, 154, 208], "match": ["RACKOWNV1*"] },
+    { "id": "lift_mount",    "label": "Forklift mounts and guides", "rgb": [204, 210, 218], "match": ["Part5*", "Part6*"] },
+    { "id": "fork",          "label": "Fork (spatula)",             "rgb": [168, 82, 214],  "match": ["Spatula*"] }
+  ]
+}

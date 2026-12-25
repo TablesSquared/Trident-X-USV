@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ipt binary
+*.iam binary
+*.ipj binary
+*.stp -text
+*.glb binary

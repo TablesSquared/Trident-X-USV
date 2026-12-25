@@ -1,0 +1,8 @@
+# Inventor
+OldVersions/
+lockfile.lck
+*.bak
+
+# Python
+__pycache__/
+*.pyc
